@@ -9,6 +9,7 @@ Este espacio está dedicado a documentar todo lo relacionado con el proyecto: us
 - [Estructura técnica del proyecto](Estructura-técnica)
 - [Hoja de ruta](Hoja-de-ruta)
 - [Recursos de aprendizaje](Recursos)
+- [Devlog](Devlog)
 
 ## ¿Qué es este proyecto?
 
