@@ -16,6 +16,6 @@ Una aplicación de consola en Kotlin para registrar ingresos y gastos personales
 
 ## Cómo colaborar
 
-Consulta el apartado [Cómo contribuir](https://github.com/Lmrocio/PROYECTO_2_DIGITALIZACI-N/CONTRIBUTING.md) del repositorio principal.
+Consulta el apartado [Cómo contribuir](https://github.com/Lmrocio/PROYECTO_2_DIGITALIZACI-N/blob/main/CONTRIBUTING.md) del repositorio principal.
 
 ¡Tu ayuda es bienvenida!
