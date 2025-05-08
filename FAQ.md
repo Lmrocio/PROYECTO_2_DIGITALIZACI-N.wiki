@@ -12,4 +12,4 @@ No por ahora. Está preparado para futuras integraciones con bases de datos loca
 ### ¿Se puede usar en otros sistemas operativos?
 Sí, es multiplataforma. Solo necesitas tener Kotlin y Java instalados.
 
-¿Tienes otra duda? [Abre un issue](https://github.com/tu-usuario/registro-gastos-kotlin/issues).
+¿Tienes otra duda? [Abre un issue](https://github.com/Lmrocio/PROYECTO_2_DIGITALIZACI-N/issues).
